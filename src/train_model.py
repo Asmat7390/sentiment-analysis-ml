@@ -4,8 +4,10 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report
 
+# Load the data
 data = pd.read_csv("data/dataset.csv")
 
+# Preprocess the data
 texts = data["review"]
 labels = data["sentiment"]
 
